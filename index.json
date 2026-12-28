@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "brands": [
+    {
+      "id": "sylvania",
+      "name": "SYLVANIA",
+      "logo": "Sylvania_Symbol.png",
+      "logo_sha256": "8761c920e9e748cfafa67d7c6f0197ff5c7ffec022d6f50544edfb405b1faa82"
+    }
+  ],
+  "devices": [
+    {
+      "unique_name": "RGB LED Light.SYLVANIA.A19",
+      "group": "RGB LED Light",
+      "vendor": "SYLVANIA",
+      "model": "A19",
+      "name": "SYLVANIA A19",
+      "brand": "sylvania",
+      "profile": "RGB_LED_Light/SYLVANIA/A19.json",
+      "revision": 2,
+      "sha256": "331386ae2f5eaeca0a2a4492cc98756fee004462ddb3fc36a8a7fbc1fb730f9f"
+    }
+  ]
+}
