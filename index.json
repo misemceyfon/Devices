@@ -1,12 +1,18 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "brands": [
     {
       "id": "sylvania",
       "name": "SYLVANIA",
       "logo": "Sylvania_Symbol.png",
       "logo_sha256": "8761c920e9e748cfafa67d7c6f0197ff5c7ffec022d6f50544edfb405b1faa82"
+    },
+    {
+      "id": "bn-link",
+      "name": "BN-LINK",
+      "logo": "BN-LINK.png",
+      "logo_sha256": "f2e3ae7c76a9d7f2ef44cba3a44bb479ffa9e22eeaa4c7cfc2f1d3aaa3e84c47"
     }
   ],
   "devices": [
@@ -22,14 +28,15 @@
       "sha256": "331386ae2f5eaeca0a2a4492cc98756fee004462ddb3fc36a8a7fbc1fb730f9f"
     },
     {
-      "unique_name": "Plug.UUSCENT.PLUG",
+      "unique_name": "Plug.BN-LINK.Plug",
       "group": "Plug",
-      "vendor": "UUSCENT",
-      "model": "PLUG",
-      "name": "UUSCENT Plug",
-      "profile": "Plug/UUSCENT/PLUG.json",
-      "revision": 1,
-      "sha256": "c7c688acc941ce133679e672d8a12496f86fd656d5694e5468d1cb0ea3f24a95"
+      "vendor": "BN-LINK",
+      "model": "Plug",
+      "name": "Plug",
+      "brand": "bn-link",
+      "profile": "Plug/BN-LINK/Plug.json",
+      "revision": 2,
+      "sha256": "167f8852a976edba10dec814591902832c6e3af266eb536cfa7275ab67dda2a0"
     }
   ]
 }
