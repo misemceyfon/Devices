@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "brands": [
     {
       "id": "sylvania",
@@ -20,6 +20,16 @@
       "profile": "RGB_LED_Light/SYLVANIA/A19.json",
       "revision": 2,
       "sha256": "331386ae2f5eaeca0a2a4492cc98756fee004462ddb3fc36a8a7fbc1fb730f9f"
+    },
+    {
+      "unique_name": "Plug.UUSCENT.PLUG",
+      "group": "Plug",
+      "vendor": "UUSCENT",
+      "model": "PLUG",
+      "name": "UUSCENT Plug",
+      "profile": "Plug/UUSCENT/PLUG.json",
+      "revision": 1,
+      "sha256": "c7c688acc941ce133679e672d8a12496f86fd656d5694e5468d1cb0ea3f24a95"
     }
   ]
 }
