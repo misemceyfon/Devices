@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "brands": [
     {
       "id": "sylvania",
@@ -35,8 +35,8 @@
       "name": "Plug",
       "brand": "bn-link",
       "profile": "Plug/BN-LINK/Plug.json",
-      "revision": 2,
-      "sha256": "167f8852a976edba10dec814591902832c6e3af266eb536cfa7275ab67dda2a0"
+      "revision": 3,
+      "sha256": "ec1d0bf540f2a506a867721e5d7a392e259fd3a5164ed255c6b72a0cac144cc9"
     }
   ]
 }
