@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "brands": [
     {
       "id": "sylvania",
@@ -28,15 +28,27 @@
       "sha256": "331386ae2f5eaeca0a2a4492cc98756fee004462ddb3fc36a8a7fbc1fb730f9f"
     },
     {
-      "unique_name": "Plug.BN-LINK.Plug",
+      "unique_name": "Plug.Plug",
       "group": "Plug",
-      "vendor": "BN-LINK",
+      "vendor": "Plug",
       "model": "Plug",
       "name": "Plug",
       "brand": "bn-link",
-      "profile": "Plug/BN-LINK/Plug.json",
-      "revision": 3,
-      "sha256": "ec1d0bf540f2a506a867721e5d7a392e259fd3a5164ed255c6b72a0cac144cc9"
+      "profile": "Plug/Plug.json",
+      "revision": 4,
+      "sha256": "a2f3524f2eda68fe9eee197f6ac3d06e67e84ada024774805f98b4af234348a1"
+    }
+  ],
+  "types": [
+    {
+      "name": "Plug",
+      "icon": "Plug/plug.png",
+      "icon_sha256": "4d7c58e34bdd9a9c9b5e90487eba66f2ed9ca21faa47780a7d55c1795d2dfe5f"
+    },
+    {
+      "name": "RGB LED Light",
+      "icon": "RGB_LED_Light/RGB_LED_LIGHT.png",
+      "icon_sha256": "9d837ab596470c624762c2f570872b15ebefd251c2a33191a175b3546247a5a8"
     }
   ]
 }
